@@ -9,6 +9,7 @@ It includes a Chinese Zhuyin (Bopomofo) input method based on libzhuyin for IBus
 
 ```
 # dnf install ibus ibus-devel libpinyin libpinyin-devel opencc opencc-devel
+# zypper install ibus ibus-devel libpinyin-devel opencc opencc-devel
 $ ./autogen.sh
 ```
 ## License
