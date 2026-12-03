@@ -11,8 +11,7 @@ msgstr ""
 "new\n"
 "POT-Creation-Date: 2025-11-06 12:25+0800\n"
 "PO-Revision-Date: 2026-11-30 14:18+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>\n"
 "Language-Team: Swedish <https://translate.fedoraproject.org/projects/ibus-"
 "libzhuyin/main/sv/>\n"
 "Language: sv\n"
@@ -84,7 +83,7 @@ msgstr "英"
 
 #: src/ZYMain.cc:98
 msgid "Libzhuyin input method"
-msgstr "Libzhuyin inmatningsmetod"
+msgstr "LibZhuyin-inmatningsmetod"
 
 #: src/ZYMain.cc:108
 msgid "New Zhuyin (debug)"
@@ -92,11 +91,11 @@ msgstr "Ny Zhuyin (felsökningsläge)"
 
 #: src/ZYMain.cc:109
 msgid "New Zhuyin input method (debug)"
-msgstr "Ny Zhuyin inmatningsmetod (felsöknings läge)"
+msgstr "Ny Zhuyin-inmatningsmetod (felsökningsläge)"
 
 #: setup/main.py:281
 msgid "Please choose a file"
-msgstr "Vänligen välj en fil"
+msgstr "Välj en fil"
 
 #: setup/main.py:307
 #, python-format
@@ -205,7 +204,7 @@ msgstr "Tangentbord"
 
 #: setup/ibus-libzhuyin-preferences.ui:412
 msgid "Enable Fuzzy Zhuyin"
-msgstr "Aktivera suddig Zhuyin"
+msgstr "Aktivera ungefärlig Zhuyin-matchning"
 
 #: setup/ibus-libzhuyin-preferences.ui:430
 msgid "l <=> n"
@@ -249,7 +248,7 @@ msgstr "en <=> eng"
 
 #: setup/ibus-libzhuyin-preferences.ui:616
 msgid "Fuzzy Zhuyin"
-msgstr "Suddig Zhuyin"
+msgstr "Ungefärlig Zhuyin-matchning"
 
 #: setup/ibus-libzhuyin-preferences.ui:638
 msgid "User Symbols"
@@ -307,7 +306,7 @@ msgstr "Ny Zhuyin inmatningsmetod för IBus"
 
 #: setup/ibus-libzhuyin-preferences.ui:908
 msgid "<small>Copyright (c) 2013-2014 Peng Wu</small>"
-msgstr "<small>Copyright (c) 2013-2014 Peng Wu</small>"
+msgstr "<small>Copyright (c) 2013–2014 Peng Wu</small>"
 
 #: setup/ibus-libzhuyin-preferences.ui:936
 msgid ""
@@ -337,8 +336,8 @@ msgstr "Om"
 
 #: data/ibus-setup-libzhuyin.desktop.in:2
 msgid "IBus LibZhuyin Setup"
-msgstr "IBus LibZhuyin inställningar"
+msgstr "IBus LibZhuyin-inställningar"
 
 #: data/ibus-setup-libzhuyin.desktop.in:3
 msgid "Set ibus-libzhuyin Preferences"
-msgstr "Ställ in ibus-libzhuyin inställningar"
+msgstr "Ange inställningar för ibus-libzhuyin"
