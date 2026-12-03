@@ -3,6 +3,7 @@
 # This file is distributed under the same license as the ibus-libzhuyin package.
 # Daniel Nylander <po@danielnylander.se>, 2026.
 # Luna Jernberg <droidbittin@gmail.com>, 2026.
+# Weblate Translation Memory <noreply-mt-weblate-translation-memory@weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: ibus-libzhuyin 1.10.5\n"
@@ -10,7 +11,8 @@ msgstr ""
 "new\n"
 "POT-Creation-Date: 2025-11-06 12:25+0800\n"
 "PO-Revision-Date: 2026-11-30 14:18+0000\n"
-"Last-Translator: Luna Jernberg <droidbittin@gmail.com>\n"
+"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
+"memory@weblate.org>\n"
 "Language-Team: Swedish <https://translate.fedoraproject.org/projects/ibus-"
 "libzhuyin/main/sv/>\n"
 "Language: sv\n"
@@ -26,7 +28,7 @@ msgstr "Kinesiska"
 
 #: src/ZYZhuyinProperties.cc:40 src/ZYZhuyinProperties.cc:93
 msgid "English"
-msgstr ""
+msgstr "Engelska"
 
 #: src/ZYZhuyinProperties.cc:45 src/ZYZhuyinProperties.cc:104
 msgid "Switch to English Mode"
@@ -70,7 +72,7 @@ msgstr "Byt till läge för traditionell kinesiska"
 
 #: src/ZYZhuyinProperties.cc:71 src/ZYZhuyinProperties.cc:73
 msgid "Preferences"
-msgstr ""
+msgstr "Inställningar"
 
 #: src/ZYZhuyinProperties.cc:76 src/ZYZhuyinProperties.cc:96
 msgid "中"
@@ -107,7 +109,7 @@ msgstr "Ny Zhuyin"
 
 #: setup/ibus-libzhuyin-preferences.ui:23
 msgid "Standard"
-msgstr ""
+msgstr "Standard"
 
 #: setup/ibus-libzhuyin-preferences.ui:28
 msgid "HSU"
@@ -183,7 +185,7 @@ msgstr "Inmatning"
 
 #: setup/ibus-libzhuyin-preferences.ui:271
 msgid "Keyboard Layout"
-msgstr ""
+msgstr "Tangentbordslayout"
 
 #: setup/ibus-libzhuyin-preferences.ui:285
 msgid "Candidate Choose Keys"
@@ -199,7 +201,7 @@ msgstr "Kräv toninformation"
 
 #: setup/ibus-libzhuyin-preferences.ui:397
 msgid "Keyboard"
-msgstr ""
+msgstr "Tangentbord"
 
 #: setup/ibus-libzhuyin-preferences.ui:412
 msgid "Enable Fuzzy Zhuyin"
@@ -256,7 +258,7 @@ msgstr "Användarsymboler"
 #: setup/ibus-libzhuyin-preferences.ui:654
 #: setup/ibus-libzhuyin-preferences.ui:697
 msgid "Edit"
-msgstr ""
+msgstr "Redigera"
 
 #: setup/ibus-libzhuyin-preferences.ui:681
 msgid "Easy Symbols"
@@ -273,7 +275,7 @@ msgstr "Rensa"
 
 #: setup/ibus-libzhuyin-preferences.ui:752
 msgid "Import"
-msgstr ""
+msgstr "Importera"
 
 #: setup/ibus-libzhuyin-preferences.ui:780
 msgid "Clear All Data"
@@ -293,7 +295,7 @@ msgstr ""
 
 #: setup/ibus-libzhuyin-preferences.ui:822
 msgid "Help"
-msgstr ""
+msgstr "Hjälp"
 
 #: setup/ibus-libzhuyin-preferences.ui:883
 msgid "<big><b>IBus Zhuyin %s</b></big>"
@@ -331,7 +333,7 @@ msgstr ""
 
 #: setup/ibus-libzhuyin-preferences.ui:965
 msgid "About"
-msgstr ""
+msgstr "Om"
 
 #: data/ibus-setup-libzhuyin.desktop.in:2
 msgid "IBus LibZhuyin Setup"
