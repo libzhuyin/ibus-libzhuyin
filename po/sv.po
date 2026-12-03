@@ -2,24 +2,27 @@
 # Copyright (C) YEAR Free Software Foundation, Inc.
 # This file is distributed under the same license as the ibus-libzhuyin package.
 # Daniel Nylander <po@danielnylander.se>, 2026.
+# Luna Jernberg <droidbittin@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: ibus-libzhuyin 1.10.5\n"
 "Report-Msgid-Bugs-To: https://github.com/libzhuyin/ibus-libzhuyin/issues/"
 "new\n"
 "POT-Creation-Date: 2025-11-06 12:25+0800\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-11-30 14:18+0000\n"
+"Last-Translator: Luna Jernberg <droidbittin@gmail.com>\n"
+"Language-Team: Swedish <https://translate.fedoraproject.org/projects/ibus-"
+"libzhuyin/main/sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #: src/ZYZhuyinProperties.cc:39 src/ZYZhuyinProperties.cc:92
 msgid "Chinese"
-msgstr ""
+msgstr "Kinesiska"
 
 #: src/ZYZhuyinProperties.cc:40 src/ZYZhuyinProperties.cc:93
 msgid "English"
@@ -27,43 +30,43 @@ msgstr ""
 
 #: src/ZYZhuyinProperties.cc:45 src/ZYZhuyinProperties.cc:104
 msgid "Switch to English Mode"
-msgstr ""
+msgstr "Byt till engelskt läge"
 
 #: src/ZYZhuyinProperties.cc:46 src/ZYZhuyinProperties.cc:105
 msgid "Switch to Chinese Mode"
-msgstr ""
+msgstr "Byt till kinesiskt läge"
 
 #: src/ZYZhuyinProperties.cc:50 src/ZYZhuyinProperties.cc:114
 msgid "Full Width"
-msgstr ""
+msgstr "Full bredd"
 
 #: src/ZYZhuyinProperties.cc:51 src/ZYZhuyinProperties.cc:115
 msgid "Half Width"
-msgstr ""
+msgstr "Halv bredd"
 
 #: src/ZYZhuyinProperties.cc:56 src/ZYZhuyinProperties.cc:120
 msgid "Switch to Half Width Mode"
-msgstr ""
+msgstr "Växla till läge med halv bredd"
 
 #: src/ZYZhuyinProperties.cc:57 src/ZYZhuyinProperties.cc:121
 msgid "Switch to Full Width Mode"
-msgstr ""
+msgstr "Växla till fullbreddsläge"
 
 #: src/ZYZhuyinProperties.cc:61 src/ZYZhuyinProperties.cc:130
 msgid "Traditional Chinese"
-msgstr ""
+msgstr "Traditionell kinesiska"
 
 #: src/ZYZhuyinProperties.cc:62 src/ZYZhuyinProperties.cc:131
 msgid "Simplified Chinese"
-msgstr ""
+msgstr "Förenklad kinesiska"
 
 #: src/ZYZhuyinProperties.cc:67 src/ZYZhuyinProperties.cc:136
 msgid "Switch to Simplfied Chinese Mode"
-msgstr ""
+msgstr "Byt till läge för förenklad kinesiska"
 
 #: src/ZYZhuyinProperties.cc:68 src/ZYZhuyinProperties.cc:137
 msgid "Switch to Traditional Chinese Mode"
-msgstr ""
+msgstr "Byt till läge för traditionell kinesiska"
 
 #: src/ZYZhuyinProperties.cc:71 src/ZYZhuyinProperties.cc:73
 msgid "Preferences"
@@ -71,36 +74,36 @@ msgstr ""
 
 #: src/ZYZhuyinProperties.cc:76 src/ZYZhuyinProperties.cc:96
 msgid "中"
-msgstr ""
+msgstr "中"
 
 #: src/ZYZhuyinProperties.cc:78 src/ZYZhuyinProperties.cc:98
 msgid "英"
-msgstr ""
+msgstr "英"
 
 #: src/ZYMain.cc:98
 msgid "Libzhuyin input method"
-msgstr ""
+msgstr "Libzhuyin inmatningsmetod"
 
 #: src/ZYMain.cc:108
 msgid "New Zhuyin (debug)"
-msgstr ""
+msgstr "Ny Zhuyin (felsökningsläge)"
 
 #: src/ZYMain.cc:109
 msgid "New Zhuyin input method (debug)"
-msgstr ""
+msgstr "Ny Zhuyin inmatningsmetod (felsöknings läge)"
 
 #: setup/main.py:281
 msgid "Please choose a file"
-msgstr ""
+msgstr "Vänligen välj en fil"
 
 #: setup/main.py:307
 #, python-format
 msgid "<big><b>New Zhuyin %s</b></big>"
-msgstr ""
+msgstr "<big><b>Ny Zhuyin %s</b></big>"
 
 #: setup/config.py:29
 msgid "New Zhuyin"
-msgstr ""
+msgstr "Ny Zhuyin"
 
 #: setup/ibus-libzhuyin-preferences.ui:23
 msgid "Standard"
@@ -108,75 +111,75 @@ msgstr ""
 
 #: setup/ibus-libzhuyin-preferences.ui:28
 msgid "HSU"
-msgstr ""
+msgstr "HSU"
 
 #: setup/ibus-libzhuyin-preferences.ui:33
 msgid "IBM"
-msgstr ""
+msgstr "IBM"
 
 #: setup/ibus-libzhuyin-preferences.ui:38
 msgid "GinYieh"
-msgstr ""
+msgstr "GinYieh"
 
 #: setup/ibus-libzhuyin-preferences.ui:43
 msgid "Eten"
-msgstr ""
+msgstr "Eten"
 
 #: setup/ibus-libzhuyin-preferences.ui:48
 msgid "Eten26"
-msgstr ""
+msgstr "Eten26"
 
 #: setup/ibus-libzhuyin-preferences.ui:53
 msgid "Standard Dvorak"
-msgstr ""
+msgstr "Standard Dvorak"
 
 #: setup/ibus-libzhuyin-preferences.ui:58
 msgid "HSU Dvorak"
-msgstr ""
+msgstr "HSU Dvorak"
 
 #: setup/ibus-libzhuyin-preferences.ui:63
 msgid "DaChen CP26"
-msgstr ""
+msgstr "DaChen CP26"
 
 #: setup/ibus-libzhuyin-preferences.ui:68
 msgid "Hanyu Pinyin"
-msgstr ""
+msgstr "Hanyu Pinyin"
 
 #: setup/ibus-libzhuyin-preferences.ui:73
 msgid "Luoma Pinyin"
-msgstr ""
+msgstr "Luoma Pinyin"
 
 #: setup/ibus-libzhuyin-preferences.ui:78
 msgid "Secondary Bopomofo"
-msgstr ""
+msgstr "Sekundär Bopomofo"
 
 #: setup/ibus-libzhuyin-preferences.ui:134
 msgid "Use Chinese Mode When Start-up"
-msgstr ""
+msgstr "Använd kinesiskt läge vid uppstart"
 
 #: setup/ibus-libzhuyin-preferences.ui:152
 msgid "Use Full Width When Start-up"
-msgstr ""
+msgstr "Använd full bredd vid uppstart"
 
 #: setup/ibus-libzhuyin-preferences.ui:170
 msgid "Use Traditional Chinese When Start-up"
-msgstr ""
+msgstr "Använd traditionell kinesiska vid uppstart"
 
 #: setup/ibus-libzhuyin-preferences.ui:188
 msgid "Always Input Numbers by Input Pad"
-msgstr ""
+msgstr "Mata alltid in siffror via inmatningsplattan"
 
 #: setup/ibus-libzhuyin-preferences.ui:206
 msgid "Use Space Key to Show Candidates"
-msgstr ""
+msgstr "Använd mellanslagstangenten för att visa kandidater"
 
 #: setup/ibus-libzhuyin-preferences.ui:224
 msgid "Show Candidates After the Cursor"
-msgstr ""
+msgstr "Visa kandidater efter markören"
 
 #: setup/ibus-libzhuyin-preferences.ui:246
 msgid "Inputting"
-msgstr ""
+msgstr "Inmatning"
 
 #: setup/ibus-libzhuyin-preferences.ui:271
 msgid "Keyboard Layout"
@@ -184,15 +187,15 @@ msgstr ""
 
 #: setup/ibus-libzhuyin-preferences.ui:285
 msgid "Candidate Choose Keys"
-msgstr ""
+msgstr "Kandidat välj tangenter"
 
 #: setup/ibus-libzhuyin-preferences.ui:319
 msgid "Candidates per Page"
-msgstr ""
+msgstr "Kandidater per sida"
 
 #: setup/ibus-libzhuyin-preferences.ui:369
 msgid "Require tone information"
-msgstr ""
+msgstr "Kräv toninformation"
 
 #: setup/ibus-libzhuyin-preferences.ui:397
 msgid "Keyboard"
@@ -200,55 +203,55 @@ msgstr ""
 
 #: setup/ibus-libzhuyin-preferences.ui:412
 msgid "Enable Fuzzy Zhuyin"
-msgstr ""
+msgstr "Aktivera suddig Zhuyin"
 
 #: setup/ibus-libzhuyin-preferences.ui:430
 msgid "l <=> n"
-msgstr ""
+msgstr "l <=> n"
 
 #: setup/ibus-libzhuyin-preferences.ui:447
 msgid "f <=> h"
-msgstr ""
+msgstr "f <=> h"
 
 #: setup/ibus-libzhuyin-preferences.ui:464
 msgid "l <=> r"
-msgstr ""
+msgstr "l <=> r"
 
 #: setup/ibus-libzhuyin-preferences.ui:481
 msgid "g <=> k"
-msgstr ""
+msgstr "g <=> k"
 
 #: setup/ibus-libzhuyin-preferences.ui:498
 msgid "c <=> ch"
-msgstr ""
+msgstr "c <=> ch"
 
 #: setup/ibus-libzhuyin-preferences.ui:515
 msgid "z <=> zh"
-msgstr ""
+msgstr "z <=> zh"
 
 #: setup/ibus-libzhuyin-preferences.ui:532
 msgid "s <=> sh"
-msgstr ""
+msgstr "s <=> sh"
 
 #: setup/ibus-libzhuyin-preferences.ui:549
 msgid "an <=> ang"
-msgstr ""
+msgstr "an <=> ang"
 
 #: setup/ibus-libzhuyin-preferences.ui:566
 msgid "in <=> ing"
-msgstr ""
+msgstr "in <=> ing"
 
 #: setup/ibus-libzhuyin-preferences.ui:583
 msgid "en <=> eng"
-msgstr ""
+msgstr "en <=> eng"
 
 #: setup/ibus-libzhuyin-preferences.ui:616
 msgid "Fuzzy Zhuyin"
-msgstr ""
+msgstr "Suddig Zhuyin"
 
 #: setup/ibus-libzhuyin-preferences.ui:638
 msgid "User Symbols"
-msgstr ""
+msgstr "Användarsymboler"
 
 #: setup/ibus-libzhuyin-preferences.ui:654
 #: setup/ibus-libzhuyin-preferences.ui:697
@@ -257,16 +260,16 @@ msgstr ""
 
 #: setup/ibus-libzhuyin-preferences.ui:681
 msgid "Easy Symbols"
-msgstr ""
+msgstr "Enkla symboler"
 
 #: setup/ibus-libzhuyin-preferences.ui:727
 #: setup/ibus-libzhuyin-preferences.ui:844
 msgid "User Phrases"
-msgstr ""
+msgstr "Användarfraser"
 
 #: setup/ibus-libzhuyin-preferences.ui:737
 msgid "Clear"
-msgstr ""
+msgstr "Rensa"
 
 #: setup/ibus-libzhuyin-preferences.ui:752
 msgid "Import"
@@ -274,7 +277,7 @@ msgstr ""
 
 #: setup/ibus-libzhuyin-preferences.ui:780
 msgid "Clear All Data"
-msgstr ""
+msgstr "Rensa all data"
 
 #: setup/ibus-libzhuyin-preferences.ui:811
 msgid ""
@@ -283,6 +286,10 @@ msgid ""
 "    \"phrase zhuyin\"\n"
 "  like \"你好 ㄋㄧˇ ㄏㄠˇ\"."
 msgstr ""
+"<b>Ordboksfilformat:</b>\n"
+"  Varje rad innehåller följande:\n"
+"    \"fras zhuyin\"\n"
+"  såsom \"你好 ㄋㄧˇ ㄏㄠˇ\"."
 
 #: setup/ibus-libzhuyin-preferences.ui:822
 msgid "Help"
@@ -290,15 +297,15 @@ msgstr ""
 
 #: setup/ibus-libzhuyin-preferences.ui:883
 msgid "<big><b>IBus Zhuyin %s</b></big>"
-msgstr ""
+msgstr "<big><b>IBus Zhuyin %s</b></big>"
 
 #: setup/ibus-libzhuyin-preferences.ui:896
 msgid "New Zhuyin input method for IBus"
-msgstr ""
+msgstr "Ny Zhuyin inmatningsmetod för IBus"
 
 #: setup/ibus-libzhuyin-preferences.ui:908
 msgid "<small>Copyright (c) 2013-2014 Peng Wu</small>"
-msgstr ""
+msgstr "<small>Copyright (c) 2013-2014 Peng Wu</small>"
 
 #: setup/ibus-libzhuyin-preferences.ui:936
 msgid ""
@@ -312,6 +319,15 @@ msgid ""
 "...\n"
 "</small>"
 msgstr ""
+"<small>\n"
+"<b>Skapare:</b>\n"
+"Peng Wu\n"
+"Peng Huang\n"
+"...\n"
+"\n"
+"<b>Bidragsgivare:</b>\n"
+"...\n"
+"</small>"
 
 #: setup/ibus-libzhuyin-preferences.ui:965
 msgid "About"
@@ -319,8 +335,8 @@ msgstr ""
 
 #: data/ibus-setup-libzhuyin.desktop.in:2
 msgid "IBus LibZhuyin Setup"
-msgstr ""
+msgstr "IBus LibZhuyin inställningar"
 
 #: data/ibus-setup-libzhuyin.desktop.in:3
 msgid "Set ibus-libzhuyin Preferences"
-msgstr ""
+msgstr "Ställ in ibus-libzhuyin inställningar"
